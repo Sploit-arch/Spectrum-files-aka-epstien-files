@@ -9,3 +9,6 @@ for ur little stunt watch spectrum crumble, sorry officialgoodaim i acc like u b
 TO BUILD THIS
 i made it very easy for u guys, slap it into ur ai and tell it to build the sprx file for u and thats all, feel free to change the gui n all sorts
 keep fucking about and ur apex is next
+
+JOIN OUR CORD FOR A BETTER CHEAT
+https://discord.gg/RDeXNJ92VR
